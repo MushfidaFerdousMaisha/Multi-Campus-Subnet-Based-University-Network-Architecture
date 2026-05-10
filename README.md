@@ -56,7 +56,7 @@ Campus 3 acts as the central hub, connecting to all other campuses via serial li
 | File | Description |
 |------|-------------|
 | `Multi-Campus Subnet-Based University Network Architecture.pkt` | Cisco Packet Tracer simulation file |
-| `Multi-Campus Subnet-Based University Network Architecture.pdf` | Full project report with design, configs, and results |
+| `Multi-Campus Subnet-Based University Network Architecture Report.pdf` | Full project report with design, configs, and results |
 
 ---
 
